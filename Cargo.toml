@@ -1,0 +1,16 @@
+[package]
+name = "ritma"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+leptos = { version = "0.8.14", features = ["csr"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+web-sys = { version = "0.3", features = ["HtmlAudioElement", "HtmlElement", "HtmlMediaElement", "KeyboardEvent", "Storage", "Window"] }
+
+[profile.dev]
+debug = 0
+incremental = false
